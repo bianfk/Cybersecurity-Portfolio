@@ -6,7 +6,7 @@ Welcome to my Cybersecurity Portfolio! This repository documents my journey into
 
 - 🧠 **[Security+ Study Notes](/Security+)** – Key concepts from the CompTIA Security+ certification (Sybex Study Guide)
 - 🧪 **[TryHackMe Labs](/TryHackMe)** – Hands-on learning from Pre-Security and Blue Team paths
-- 🕵️ **[KC7 Investigations](/KC7Investigations)** – Threat hunting and investigative practice in Azure Data Explorer (ADX)
+- 🕵️ **[KC7 Investigations](/KC7%20Investigations)** – Threat hunting and investigative practice in Azure Data Explorer (ADX)
 - 🏠 **Home Labs** – Projects and virtual environments built to simulate real-world security scenarios
 - 🧾 **Threat Research** – Malware, phishing, and attack technique analysis
 - 🔐 **[Certifications](https://github.com/bianfk/bianfk?tab=readme-ov-file#certifications)** – My progress and reflections on cybersecurity certifications
