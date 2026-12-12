@@ -8,9 +8,9 @@ This folder contains my hands-on learning journey through [TryHackMe](https://tr
 
 | Path | Status | Focus |
 |------|--------|-------|
-| [Pre-Security](TryHackMe/Pre-Security) | ✅ Done | Core concepts: networking, OS, CLI |
-| [Cyber Security 101](TryHackMe/Cyber%20Security%20101) | 🕐 In Progress | Networking, crypto, Windows/Linux/AD, offensive tools, defensive tools |
-| [Defending Azure](TryHackMe/Defending%20Azure) | 🕐 In Progress | Microsoft Sentinel, KQL, Defender XDR, Cloud SOC skills |
+| [Pre-Security](./Pre-Security) | ✅ Done | Core concepts: networking, OS, CLI |
+| [Cyber Security 101](./Cyber%20Security%20101) | 🕐 In Progress | Networking, crypto, Windows/Linux/AD, offensive tools, defensive tools |
+| [Defending Azure](./Defending%20Azure) | 🕐 In Progress | Microsoft Sentinel, KQL, Defender XDR, Cloud SOC skills |
 | AI Security | 🔜 Planned | Securing LLMs, prompt injection, AI threat modeling |
 | Agentic AI Security | 🔜 Planned | Securing autonomous AI agents, OWASP AI Top 10 |
 
