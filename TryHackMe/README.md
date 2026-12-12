@@ -1,6 +1,6 @@
 # 🧠 TryHackMe Cybersecurity Lab & Notes
 
-This folder contains my hands-on learning journey through [TryHackMe](https://tryhackme.com/) — a platform designed to build practical cybersecurity skills through guided, gamified labs. My focus is on content relevant to **Blue Team roles**, especially **SOC Analyst** work.
+This folder contains my hands-on learning journey through [TryHackMe](https://tryhackme.com/p/sibifid) — a platform designed to build practical cybersecurity skills through guided, gamified labs. My focus is on **Cloud Security** and **Blue Team/SOC Analyst** work.
 
 ---
 
@@ -8,10 +8,11 @@ This folder contains my hands-on learning journey through [TryHackMe](https://tr
 
 | Path | Status | Focus |
 |------|--------|-------|
-| Pre-Security | ✅ Done | Core concepts: networking, OS, CLI |
-| Cyber Security 101 | 🕐 In Progress | Networking, crypto, Windows/Linux/AD, offensive tools, defensive tools, and careers |
-| SOC Level 1 | 🔜 Planned | Real-world SOC workflows, tools, detection |
-| Blue Team | 🔜 Planned | Defense, SIEM, threat hunting, incident response |
+| [Pre-Security](TryHackMe/Pre-Security) | ✅ Done | Core concepts: networking, OS, CLI |
+| [Cyber Security 101](TryHackMe/Cyber%20Security%20101) | 🕐 In Progress | Networking, crypto, Windows/Linux/AD, offensive tools, defensive tools |
+| [Defending Azure](TryHackMe/Defending%20Azure) | 🕐 In Progress | Microsoft Sentinel, KQL, Defender XDR, Cloud SOC skills |
+| AI Security | 🔜 Planned | Securing LLMs, prompt injection, AI threat modeling |
+| Agentic AI Security | 🔜 Planned | Securing autonomous AI agents, OWASP AI Top 10 |
 
 ---
 
@@ -33,13 +34,12 @@ Each room is documented using a simple, structured format to help:
 
 - 🔗 **Networking & Protocols** (ICMP, DNS, TCP/IP)
 - 🖥️ **Operating Systems** (Linux, Windows, CLI skills)
-- 🧠 **Cybersecurity Fundamentals** (CIA triad, threat actors)
-- 📊 **Log Analysis** (Sysmon, Event Logs, file monitoring)
-- 🛠️ **Security Tools** (Wireshark, Splunk, Suricata, Zeek)
-- 🔍 **Threat Detection** (Indicators of Compromise, malware behavior)
-- 🧱 **Defense Techniques** (firewalls, hardening, patching)
-- 🏹 **Attack Simulations** (phishing, privilege escalation)
-- 🎯 **SOC Use Cases** (alert triage, incident investigation)
+- ☁️ **Cloud Security** (Microsoft Sentinel, Defender XDR, Entra ID)
+- 📊 **Log Analysis & SIEM** (KQL, Splunk, Azure Data Explorer)
+- 🛠️ **Security Tools** (Wireshark, Nmap, Metasploit, Suricata)
+- 🔍 **Threat Detection** (Indicators of Compromise, malware behavior, threat hunting)
+- 🧱 **Defense Techniques** (firewalls, hardening, patching, Incident Response)
+- 🤖 **AI Security** (Prompt Injection, AI Threat Modeling, Agentic Workflows)
 
 ---
 
@@ -48,15 +48,16 @@ Each room is documented using a simple, structured format to help:
 > "Theory teaches you what to do. TryHackMe teaches you how to do it."
 
 TryHackMe provides real-world, **job-ready experience** with:
-- Network and system security
-- Threat detection and mitigation
-- Blue Team tooling in realistic scenarios
+- Network, system, and cloud security
+- Threat detection and mitigation in Microsoft environments
+- Blue Team tooling and AI security concepts in realistic scenarios
 
 ---
 
 ## 📍 Progress Tracker
 
-- ✅ Completed Learning Paths: 1
+- ✅ Completed Learning Paths: 1 (Pre-Security)
+- 🕐 Currently Working On: Cyber Security 101 & Defending Azure
 
 ---
 
