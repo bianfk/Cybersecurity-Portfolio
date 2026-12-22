@@ -1,4 +1,4 @@
-**Link to verified badge:** [KC7 Badge - JoJo's Hospital](https://kc7cyber.com/badges/earned/108713)
+**Link to verified badge:** [KC7 Badge - JoJo's Hospital](https://kc7cyber.com/badges/earned/108714)
 
 ## 🎯 The Scenario
 JoJo's Hospital was hit by a ransomware attack. The LockByte group encrypted 321 machines and 6,420 files. The initial suspicion was on a malvertisement, but the real story involved an initial access broker (SharkFin7) who compromised the network, stole credentials, and sold access to the ransomware group. The goal was to trace the attack from the first click to the final ransom note.
